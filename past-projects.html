@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recent Projects – Juan F Poyatos</title>
+    <title>Past Projects – Juan F Poyatos</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Baskerville&display=swap');
 
@@ -35,6 +35,7 @@
         .project-title {
             font-weight: bold;
             font-size: 1.1em;
+            margin-top: 0;
             margin-bottom: 1px;
         }
 
@@ -48,6 +49,28 @@
             font-weight: bold;
         }
 
+        .publications {
+            font-size: 0.9em;
+            line-height: 1.5;
+            text-align: left;
+        }
+
+        .publication-label {
+            font-style: italic;
+        }
+
+        .publications a {
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 2px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+        }
+
         a:hover {
             text-decoration: underline;
         }
@@ -58,14 +81,129 @@
     <div class="container">
         <h1>Past projects</h1>
 
-        <div class="project">
-            <div class="project-title">Full description ... soon</div>
-            <p>I have worked in many, many different areas. This either means a) I am getting older, or b) I have the attention span of a particularly curious goldfish. Possibly both. I’ll try to describe 
-                these projects in more detail soon; but for now, here’s a definitely incomplete list of the topics they have touched on: what can, and cannot, be predicted,
-                learning in natural and artificial systems, regulation and dysregulation of collectives, architecture of biological networks, the evolutionary dynamics of cancer, 
-                function and evolution of the eukaryotic genome, nonlinear dynamics of biological circuits, origin of life,
-                design and engineering of synthetic circuits, quantum computing in noisy conditions, quantum state tomography, quantum process engineering, and quantum chaos.
-                </a></p>   
+        <p>I have worked in many, many different areas. This either means a) I am getting older, or b) I have the attention span of a particularly curious goldfish. Possibly both. Looking back, though, there is a recurring theme: how complex behavior emerges from interacting components, what can be predicted about that behavior, and how it can be controlled. Here is a (necessarily incomplete) account of some of these projects, organized by research area rather than chronologically.</p>
+
+        <div class="project" id="phenotype-prediction">
+            <h2 class="project-title">Phenotype prediction and the consequences of mutations</h2>
+            <p>How much can we learn about a phenotype from its underlying genotype? Using metabolism as a model system, we explored the limitations of phenotype prediction, the origins of genetic buffering and potentiation, and the contribution of individual mutations to the fitness costs of complex genotypes. We also examined how global transcriptional responses can aggravate the effects of loss-of-function mutations. A common question is how the organization of a biological system shapes the relationship between genetic perturbations and their phenotypic consequences.</p>
+            <p class="publications"><span class="publication-label">Related publications:</span>
+                <a href="https://doi.org/10.1371/journal.pcbi.1011631">Limits of phenotype prediction in metabolism</a> (2023);
+                <a href="https://doi.org/10.1093/molbev/msab193">Fitness costs of complex mutations</a> (2021);
+                <a href="https://doi.org/10.1093/molbev/msaa280">Suboptimal transcriptional responses to mutations</a> (2021);
+                <a href="https://doi.org/10.1371/journal.pcbi.1008185">Genetic buffering and potentiation</a> (2020);
+                <a href="http://libros.csic.es/index.php?cPath=164">The genesis of the phenotype (CSIC white paper)</a> (2021).
+            </p>
+        </div>
+
+        <div class="project" id="genome-organization">
+            <h2 class="project-title">Genome organization and the regulation of gene expression</h2>
+            <p>Why are genes arranged in particular ways along a chromosome, and how does this arrangement relate to their regulation? We studied the conservation of gene order in yeasts, the possibility of optimal gene arrangements, and the influence of global transcriptional regulation on bacterial gene order. A related line of work explored how local genetic and epigenetic regulation modifies global patterns of gene expression, and how eukaryotic genes balance expression noise and plasticity. These studies connect the physical organization of genomes with the regulation and evolution of gene activity.</p>
+            <p class="publications"><span class="publication-label">Related publications:</span>
+                <a href="https://doi.org/10.1016/j.isci.2020.101029">Global transcriptional regulation and bacterial gene order</a> (2020);
+                <a href="https://doi.org/10.1371/journal.pcbi.1007353">Global and local transcriptional programs</a> (2019);
+                <a href="https://doi.org/10.1186/1471-2164-13-343">Noise and plasticity in eukaryotic gene expression</a> (2012);
+                <a href="https://doi.org/10.1186/gb-2007-8-11-r233">Gene order conservation in yeasts</a> (2007);
+                <a href="https://doi.org/10.1016/j.tig.2006.06.003">Is optimal gene order possible?</a> (2006).
+            </p>
+        </div>
+
+        <div class="project" id="biological-networks">
+            <h2 class="project-title">Architecture and evolution of biological networks</h2>
+            <p>A network is more than a collection of interactions. We investigated the biological significance of modules in protein interaction networks, the assembly of transcriptional network motifs, and the balance between weak and strong genetic interactions. We also explored how genetic networks are rewired when the genetic background changes. The broader aim was to understand which features of network architecture have functional or evolutionary significance, and to identify design principles that help explain the organization of biological systems.</p>
+            <p class="publications"><span class="publication-label">Related publications:</span>
+                <a href="https://doi.org/10.1093/gbe/evu255">Rewiring genetic networks</a> (2014);
+                <a href="https://doi.org/10.1371/journal.pone.0014598">Weak and strong genetic interactions</a> (2011);
+                <a href="https://doi.org/10.1371/journal.pone.0003657">Assembly of transcriptional network motifs</a> (2008);
+                <a href="https://doi.org/10.1186/gb-2004-5-11-r93">Biological relevance of protein network modules</a> (2004);
+                <a href="https://doi.org/10.1007/978-1-4614-3567-9_9">Design principles in biological systems (book chapter)</a> (2012).
+            </p>
+        </div>
+
+        <div class="project" id="regulatory-circuits">
+            <h2 class="project-title">Dynamics, information processing and engineering of genetic circuits</h2>
+            <p>How do cells detect signals, process information and make decisions in the presence of noise? We studied the dynamical principles of genetic oscillators, multistable switches involved in differentiation, and the trade-offs that arise in signal detection. We examined how redundancy and feedback affect information transmission and response dynamics, using both theoretical models and bacterial regulatory systems. This work also involved dissecting the regulation of antibiotic resistance, investigating molecular recognition by transcription factors, and exploring the dynamics and mutational landscape of a minimal synthetic RNA regulatory circuit in living cells.</p>
+            <p class="publications"><span class="publication-label">Related publications:</span>
+                <a href="https://doi.org/10.1038/s41540-017-0031-2">Regulation of multiple antibiotic resistance</a> (2017);
+                <a href="https://doi.org/10.1371/journal.pcbi.1005156">Redundancy and information transfer</a> (2016);
+                <a href="https://doi.org/10.1038/srep36196">Antagonistic autoregulation</a> (2016);
+                <a href="https://doi.org/10.1016/j.bpj.2015.07.021">A minimal synthetic riboregulatory circuit</a> (2015);
+                <a href="https://doi.org/10.1371/journal.pcbi.1000989">Recognition code in the LacI family</a> (2010);
+                <a href="https://doi.org/10.1371/journal.pone.0012314">Signal detection and noise tolerance</a> (2010);
+                <a href="https://doi.org/10.1371/journal.pcbi.1000235">Multistable decision switches</a> (2008);
+                <a href="https://doi.org/10.1073/pnas.0602119103">Autogenous and nonautogenous regulation</a> (2006);
+                <a href="https://doi.org/10.1371/journal.pcbi.0020030">Two-component genetic oscillators</a> (2006).
+            </p>
+        </div>
+
+        <div class="project" id="microbial-collectives">
+            <h2 class="project-title">Cooperation and the regulation of microbial collectives</h2>
+            <p>What allows a collection of individuals to function as a collective? We studied how phenotypic plasticity can promote sustainable growth when individuals exploit a shared resource, and how feedback between ecological and evolutionary processes can rescue cooperation in microbial populations. We also investigated higher-order interactions in microbial consortia, asking how the functional behavior of a community departs from what one might expect from its constituent species. These projects address the emergence, stability and predictability of collective function.</p>
+            <p class="publications"><span class="publication-label">Related publications:</span>
+                <a href="https://doi.org/10.1371/journal.pbio.3000550">Higher-order interactions in microbial consortia</a> (2019);
+                <a href="https://doi.org/10.1038/srep42561">Eco-evolutionary feedbacks and cooperation</a> (2017);
+                <a href="https://doi.org/10.1098/rsif.2012.1006">Plasticity and sustainable growth in the commons</a> (2013).
+            </p>
+        </div>
+
+        <div class="project" id="aging-cancer">
+            <h2 class="project-title">Aging, tissue homeostasis and cancer</h2>
+            <p>At the cellular and tissue scales, the balance between maintenance, competition and proliferation has important consequences. We explored the non-neutral role of replicative senescence in tissue homeostasis and tumorigenesis, as well as persistent competition between stem cells and their daughters in the Drosophila germline niche. In a separate line of work on cellular metabolism, we investigated whether tolerance to an imbalance in the NADH/NAD<sup>+</sup> redox couple could anticipate aging and the effects of interventions aimed at counteracting it.</p>
+            <p class="publications"><span class="publication-label">Related publications:</span>
+                <a href="https://doi.org/10.1016/j.isci.2021.102697">NADH/NAD+ imbalance and aging</a> (2021);
+                <a href="https://doi.org/10.1242/dev.033340">Competition in the Drosophila germline stem cell niche</a> (2009);
+                <a href="https://doi.org/10.1016/j.jtbi.2004.05.011">Replicative senescence and tumorigenesis</a> (2004).
+            </p>
+        </div>
+
+        <div class="project" id="epidemiological-inference">
+            <h2 class="project-title">Inference from epidemiological time series</h2>
+            <p>During the COVID-19 pandemic, we addressed a different problem of biological inference: whether evidence of immunity to SARS-CoV-2 could be extracted from population-level 
+                epidemiological time series. The study explored what such aggregate observations can reveal about immunity, as well as the limitations of this type of inference (note: the dynamics 
+                of publication while covid was particularly strange; do read our response to reviewers)</p>
+            <p class="publications"><span class="publication-label">Related publications:</span>
+                <a href="https://doi.org/10.12688/f1000research.28482.3">Evidence for immunity to SARS-CoV-2 from epidemiological data series</a>.
+            </p>
+        </div>
+
+        <div class="project" id="origin-of-life">
+            <h2 class="project-title">Emergence of catalytic networks and the origin of life</h2>
+            <p>How might organized networks emerge from populations of interacting replicators? We explored this question using spatially extended models of evolving replicators and catalytic interactions. In particular, we studied the role of surfaces and limited transport in shaping network topology and selecting particular interaction motifs. This work connects questions about spatial organization and molecular evolution with the emergence of early forms of biological organization.</p>
+            <p class="publications"><span class="publication-label">Related publications:</span>
+                <a href="https://doi.org/10.1209/epl/i2003-00265-7">Motif selection in evolving replicators</a> (2003).
+            </p>
+        </div>
+
+        <div class="project" id="quantum-computing">
+            <h2 class="project-title">Quantum computation with trapped ions</h2>
+            <p>In my earlier work in quantum physics, we investigated schemes for implementing quantum computation using trapped ions. A central question was how to realize quantum logic gates when the motional degrees of freedom of the ions are not perfectly cooled. We explored quantum gates operating with thermally excited ions and the characterization of decoherence processes that affect quantum computation. These studies addressed the problem of implementing and understanding quantum information processing under experimentally relevant conditions.</p>
+            <p class="publications"><span class="publication-label">Related publications:</span>
+                <a href="https://doi.org/10.1002/1521-3978%28200009%2948%3A9/11%3C785%3A%3AAID-PROP785%3E3.0.CO%3B2-V">Schemes of quantum computation with trapped ions</a> (2000);
+                <a href="https://doi.org/10.1103/PhysRevLett.81.1322">Quantum gates with hot trapped ions</a> (1998);
+                <a href="https://doi.org/10.1364/oe.2.000372">Characterization of decoherence processes</a> (1998);
+                <a href="https://doi.org/10.1007/978-3-662-04209-0_4">Quantum gates and quantum computation with trapped ions (book chapter)</a> (2000);
+                <a href="https://doi.org/10.1238/Physica.Topical.086a00072">From classical to quantum computers</a> (2000).
+            </p>
+        </div>
+
+        <div class="project" id="quantum-engineering">
+            <h2 class="project-title">Quantum state and process characterization and engineering</h2>
+            <p>How can we prepare, characterize and control a quantum system? We developed approaches to reconstruct the motional quantum state of a trapped ion and to characterize a quantum process completely, using a two-qubit quantum gate as an example. We also explored quantum reservoir engineering, in which controlled coupling to an environment is used to design dissipative quantum dynamics, as well as the use of state synthesis to control quantum transport. Related work addressed ion interferometry and the preparation of nonclassical motional states.</p>
+            <p class="publications"><span class="publication-label">Related publications:</span>
+                <a href="https://doi.org/10.1103/PhysRevLett.83.3166">Controlling quantum transport by state synthesis</a> (1999);
+                <a href="https://doi.org/10.1103/PhysRevLett.78.390">Complete characterization of a quantum process</a> (1997);
+                <a href="https://doi.org/10.1103/PhysRevLett.77.4728">Quantum reservoir engineering</a> (1996);
+                <a href="https://doi.org/10.1103/PhysRevA.53.R1966">Motion tomography of a trapped ion</a> (1996);
+                <a href="https://doi.org/10.1103/PhysRevA.54.1532">Ion interferometry and nonclassical states</a> (1996).
+            </p>
+        </div>
+
+        <div class="project" id="quantum-optics">
+            <h2 class="project-title">Quantum optics and nonclassical radiation</h2>
+            <p>My earliest research focused on the interaction between matter and radiation in the Jaynes-Cummings model. We investigated the statistical properties of the emitted radiation and the generation of nonclassical light, including squeezed fields and sub-Poissonian photon statistics, in the presence of thermal contributions. The central issue was how quantum interactions can produce field fluctuations that differ from those of classical radiation.</p>
+            <p class="publications"><span class="publication-label">Related publications:</span>
+                <a href="https://doi.org/10.1103/PhysRevA.51.2450">Sub-Poissonian and squeezed fields</a> (1995);
+                <a href="https://doi.org/10.1080/09500349514550531">Squeezing in the thermal Jaynes-Cummings model</a> (1995);
+                <a href="https://dialnet.unirioja.es/servlet/articulo?codigo=4504670">Estadística de la radiación emitida (bibliographic record)</a> (1995).
             </p>
         </div>
 
